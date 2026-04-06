@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bonnat Tan | Cyber Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Bebas+Neue&family=Exo+2:wght@100;300;400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="cur"></div>
+<div id="cur2"></div>
+
+<!-- MATRIX RAIN -->
+<canvas id="matrixCanvas"></canvas>
+
+<!-- PARTICLE BG -->
+<canvas id="bgCanvas"></canvas>
+
+<!-- NAV -->
+<nav>
+  <span class="nav-id">BT_404 // CYBER</span>
+  <ul class="nav-links">
+    <li><a href="#skills">skills</a></li>
+    <li><a href="#experience">exp</a></li>
+    <li><a href="#projects">projects</a></li>
+    <li><a href="#education">formation</a></li>
+    <li><a href="#contact">contact</a></li>
+  </ul>
+  <div class="ping"><span></span>OPEN — MAI 2026</div>
+</nav>
+
+<!-- HERO -->
+<section id="hero" style="display:flex;gap:48px;align-items:center">
+  <div class="hero-left">
+    <div class="hero-tag">// CYBERSECURITY STUDENT — ETHICAL HACKER</div>
+    <div class="name-wrap">
+      <span class="name-row glitch-name" data-t="BONNAT">
+        <span style="--i:0">B</span><span style="--i:1">O</span><span style="--i:2">N</span><span style="--i:3">N</span><span style="--i:4">A</span><span style="--i:5">T</span>
+      </span>
+      <span class="name-row second glitch-name" data-t="TAN">
+        <span style="--i:0">T</span><span style="--i:1">A</span><span style="--i:2">N</span>
+      </span>
+    </div>
+    <div class="hero-sub">PENTEST · OFFENSIVE SEC · RED TEAM</div>
+    <p class="hero-p">
+      Bachelor Cybersécurité @ <strong>Guardia School Paris</strong>.<br>
+      Certifié <strong>Cisco CCNA3</strong>. Passionné par l'offensive security,<br>
+      les CTF et le hacking éthique.
+    </p>
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-n rootme-stat" id="cnt1">0<span class="sfx">pts</span></div>
+        <div class="stat-l">ROOT-ME SCORE</div>
+      </div>
+      <div class="stat">
+        <div class="stat-n">CCNA<span class="sfx">3</span></div>
+        <div class="stat-l">CISCO CERT</div>
+      </div>
+      <div class="stat">
+        <div class="stat-n">2<span class="sfx">mo</span></div>
+        <div class="stat-l">STAGE DISPO</div>
+      </div>
+    </div>
+    <div class="cta">
+      <a href="mailto:bonnat.tan404@gmail.com" class="btn btn-g">▶ CONTACT</a>
+      <a href="https://github.com/Bonnat404" target="_blank" class="btn btn-o">⌥ GITHUB</a>
+      <a href="https://linkedin.com/in/bonnat-tan-843069388" target="_blank" class="btn btn-o">in LINKEDIN</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="rings">
+      <div class="ring"></div>
+      <div class="ring"></div>
+      <div class="ring"></div>
+      <div class="ring"></div>
+      <div class="ring-center">
+        <div class="big">BT</div>
+        <div class="sm">CYBER / 404</div>
+      </div>
+      <div class="skill-badge">NMAP</div>
+      <div class="skill-badge">BURP SUITE</div>
+      <div class="skill-badge">METASPLOIT</div>
+      <div class="skill-badge">WIRESHARK</div>
+      <div class="skill-badge">LINUX</div>
+      <div class="skill-badge">ROOT-ME</div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="sh rv">
+    <span class="sh-n">01</span>
+    <h2 class="sh-t">COMPÉTENCES</h2>
+    <div class="sh-l"></div>
+  </div>
+  <div class="skills-wrap">
+    <div>
+      <div class="skill-cat">
+        <div class="cat-title">// OUTILS OFFENSIFS</div>
+        <div class="skill-bar"><div class="bar-head"><span class="bar-name">Burp Suite</span><span class="bar-pct">82%</span></div><div class="bar-track"><div class="bar-fill" data-w="82"></div></div></div>
+        <div class="skill-bar"><div class="bar-head"><span class="bar-name">Metasploit</span><span class="bar-pct">72%</span></div><div class="bar-track"><div class="bar-fill" data-w="72"></div></div></div>
+        <div class="skill-bar"><div class="bar-head"><span class="bar-name">Nmap / Recon</span><span class="bar-pct">85%</span></div><div class="bar-track"><div class="bar-fill" data-w="85"></div></div></div>
+        <div class="skill-bar"><div class="bar-head"><span class="bar-name">Wireshark</span><span class="bar-pct">78%</span></div><div class="bar-track"><div class="bar-fill" data-w="78"></div></div></div>
+      </div>
+      <div class="skill-cat">
+        <div class="cat-title">// RÉSEAU & SYSTÈMES</div>
+        <div class="skill-bar"><div class="bar-head"><span class="bar-name">Linux / Bash</span><span class="bar-pct">83%</span></div><div class="bar-track"><div class="bar-fill" data-w="83"></div></div></div>
+        <div class="skill-bar"><div class="bar-head"><span class="bar-name">CCNA / TCP-IP</span><span class="bar-pct">88%</span></div><div class="bar-track"><div class="bar-fill" data-w="88"></div></div></div>
+        <div class="skill-bar"><div class="bar-head"><span class="bar-name">Windows Server</span><span class="bar-pct">70%</span></div><div class="bar-track"><div class="bar-fill" data-w="70"></div></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="skill-cat">
+        <div class="cat-title">// DÉVELOPPEMENT</div>
+        <div class="skill-bar"><div class="bar-head"><span class="bar-name">Python</span><span class="bar-pct">73%</span></div><div class="bar-track"><div class="bar-fill" data-w="73"></div></div></div>
+        <div class="skill-bar"><div class="bar-head"><span class="bar-name">PHP / HTML / CSS</span><span class="bar-pct">68%</span></div><div class="bar-track"><div class="bar-fill" data-w="68"></div></div></div>
+      </div>
+      <div class="skill-cat">
+        <div class="cat-title">// VULNÉRABILITÉS WEB</div>
+        <div class="tag-cloud">
+          <div class="tc">SQLi</div><div class="tc">XSS</div><div class="tc">CSRF</div>
+          <div class="tc">IDOR</div><div class="tc">RCE</div><div class="tc">LFI</div>
+          <div class="tc">Auth Bypass</div><div class="tc">Path Traversal</div>
+          <div class="tc">Cryptographie</div><div class="tc">Stéganographie</div>
+          <div class="tc">OSINT</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="sh rv">
+    <span class="sh-n">02</span>
+    <h2 class="sh-t">EXPÉRIENCE</h2>
+    <div class="sh-l"></div>
+  </div>
+  <div class="exp-timeline">
+    <div class="exp-item">
+      <div class="exp-dot"></div>
+      <div class="exp-date">MARS 2023 → JUIN 2023</div>
+      <div class="exp-role">Opérateur Plateforme</div>
+      <div class="exp-co">Lucky Lottery — Phnom Penh, Cambodge</div>
+      <ul class="exp-list">
+        <li>Gestion des accès utilisateurs & contrôle opérationnel de sessions</li>
+        <li>Tests fonctionnels web — identification de bugs & remontée d'anomalies</li>
+        <li>Vérification d'intégrité des résultats en temps réel</li>
+        <li>Monitoring des flux financiers et gestion des soldes partenaires</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="sh rv">
+    <span class="sh-n">03</span>
+    <h2 class="sh-t">PROJETS</h2>
+    <div class="sh-l"></div>
+  </div>
+  <div class="proj-grid">
+    <div class="proj-card">
+      <div class="proj-num">// 001</div>
+      <div class="proj-title">ROOT-ME CTF</div>
+      <p class="proj-desc">Challenges intensifs sur Root-Me Pro — vulnérabilités Web (SQLi, XSS), sécurité réseau, cryptographie et forensics.</p>
+      <div class="proj-pill">⚡ 7025 PTS</div>
+    </div>
+    <div class="proj-card">
+      <div class="proj-num">// 002</div>
+      <div class="proj-title">HOME LAB PENTEST</div>
+      <p class="proj-desc">Environnement virtualisé (VMs) pour simuler des scénarios d'attaque/défense. Exploitation pratique des vecteurs courants.</p>
+      <div class="proj-pill">🖥 VM ISOLÉES ACTIVES</div>
+    </div>
+    <div class="proj-card">
+      <div class="proj-num">// 003</div>
+      <div class="proj-title">THREAT INTELLIGENCE</div>
+      <p class="proj-desc">Veille quotidienne des nouvelles CVE, menaces et techniques d'attaque via flux spécialisés et plateformes communautaires.</p>
+      <div class="proj-pill">📡 FEED QUOTIDIEN</div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="sh rv">
+    <span class="sh-n">04</span>
+    <h2 class="sh-t">FORMATION</h2>
+    <div class="sh-l"></div>
+  </div>
+  <div class="edu-grid">
+    <div class="edu-card">
+      <div class="edu-bar"></div>
+      <div class="edu-d">SEPT 2025 → AUJOURD'HUI</div>
+      <div class="edu-deg">Bachelor Cybersécurité</div>
+      <div class="edu-sch">Guardia Cybersecurity School — Paris, France</div>
+    </div>
+    <div class="edu-card">
+      <div class="edu-bar"></div>
+      <div class="edu-d">MAI 2023 → DÉC 2024</div>
+      <div class="edu-deg">Ingénieur Réseau — CCNA3</div>
+      <div class="edu-sch">Sunrise Institute — Phnom Penh, Cambodge</div>
+    </div>
+    <div class="edu-card">
+      <div class="edu-bar"></div>
+      <div class="edu-d">MARS 2022 → OCT 2022</div>
+      <div class="edu-deg">Licence de Droit — 1ère Année</div>
+      <div class="edu-sch">Royal University of Law & Economics — Phnom Penh</div>
+    </div>
+    <div class="edu-card">
+      <div class="edu-bar"></div>
+      <div class="edu-d">JAN 2019 → JUIL 2019</div>
+      <div class="edu-deg">Développement Web & Multimédia</div>
+      <div class="edu-sch">Master IT — Battambang, Cambodge</div>
+    </div>
+  </div>
+  <div class="lang-section rv">
+    <div class="lang-header">// LANGUES</div>
+    <div class="lang-cards">
+      <div class="lang-card" data-lang="KH">
+        <div class="lang-flag-ring"><span class="lang-code">ខ្មែរ</span></div>
+        <div class="lang-card-name">KHMER</div>
+        <div class="lang-card-level">LANGUE MATERNELLE</div>
+        <div class="lang-dots"><span class="ld active"></span><span class="ld active"></span><span class="ld active"></span><span class="ld active"></span><span class="ld active"></span></div>
+      </div>
+      <div class="lang-card" data-lang="FR">
+        <div class="lang-flag-ring"><span class="lang-code">FR</span></div>
+        <div class="lang-card-name">FRANÇAIS</div>
+        <div class="lang-card-level">NIVEAU B1</div>
+        <div class="lang-dots"><span class="ld active"></span><span class="ld active"></span><span class="ld active"></span><span class="ld"></span><span class="ld"></span></div>
+      </div>
+      <div class="lang-card" data-lang="EN">
+        <div class="lang-flag-ring"><span class="lang-code">EN</span></div>
+        <div class="lang-card-name">ANGLAIS</div>
+        <div class="lang-card-level">NIVEAU B1</div>
+        <div class="lang-dots"><span class="ld active"></span><span class="ld active"></span><span class="ld active"></span><span class="ld"></span><span class="ld"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="sh rv">
+    <span class="sh-n">05</span>
+    <h2 class="sh-t">CONTACT</h2>
+    <div class="sh-l"></div>
+  </div>
+  <div class="contact-split">
+    <div class="rv">
+      <a href="mailto:bonnat.tan404@gmail.com" class="clink">
+        <div class="clink-ico">@</div>
+        <div><span class="clink-lbl">EMAIL</span><span class="clink-val">bonnat.tan404@gmail.com</span></div>
+      </a>
+      <a href="tel:+33758203018" class="clink">
+        <div class="clink-ico">☎</div>
+        <div><span class="clink-lbl">TÉLÉPHONE</span><span class="clink-val">+33 7 58 20 30 18</span></div>
+      </a>
+      <a href="https://github.com/Bonnat404" target="_blank" class="clink">
+        <div class="clink-ico">GH</div>
+        <div><span class="clink-lbl">GITHUB</span><span class="clink-val">github.com/Bonnat404</span></div>
+      </a>
+      <a href="https://linkedin.com/in/bonnat-tan-843069388" target="_blank" class="clink">
+        <div class="clink-ico">in</div>
+        <div><span class="clink-lbl">LINKEDIN</span><span class="clink-val">linkedin.com/in/bonnat-tan</span></div>
+      </a>
+    </div>
+    <div class="rv">
+      <div class="avail">
+        <div class="avail-status"><div class="dot"></div>DISPONIBLE — STAGE</div>
+        <div class="avail-body">
+          Recherche un <strong>stage de 2 mois</strong> dès <strong>mai 2026</strong>.<br><br>
+          Domaines visés : <strong>pentest</strong>, audit de sécurité, red team.<br><br>
+          Basé à <strong>Villejuif (94)</strong> — mobilité Île-de-France.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span>© 2026 BONNAT TAN</span>
+  <span>BT_404 // CYBERSECURITY</span>
+  <span>VILLEJUIF · IDF · FR</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
